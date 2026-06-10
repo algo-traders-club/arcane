@@ -1,0 +1,12 @@
+[project]
+name = "arcane"
+version = "0.1.0"
+description = "Minimal ARC chain trading agent for Circle's ARC EVM network"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "web3>=7.0",
+    "fastapi>=0.111",
+    "uvicorn[standard]>=0.29",
+    "pydantic-settings>=2.0",
+]
