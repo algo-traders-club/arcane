@@ -2,7 +2,7 @@ import sqlite3
 from datetime import datetime, timezone
 from pathlib import Path
 
-DB_PATH = Path("arcane.db")
+DB_PATH = Path("archer.db")
 
 
 def init_db() -> None:

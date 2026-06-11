@@ -4,7 +4,7 @@ from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, HTTPException
 
-from arcane import run_cycle
+from archer import run_cycle
 from chain import from_usdc_units, get_gas_price, get_usdc_balance, w3
 from config import settings
 from db import get_recent_trades, init_db

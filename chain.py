@@ -4,7 +4,7 @@ from web3 import Web3
 
 from config import settings
 
-logger = logging.getLogger("arcane.chain")
+logger = logging.getLogger("archer.chain")
 
 USDC_DECIMALS = 6
 

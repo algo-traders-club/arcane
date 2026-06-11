@@ -11,5 +11,5 @@ wheels/
 
 # Secrets and local data
 .env
-arcane.db
+archer.db
 *.db

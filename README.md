@@ -1,6 +1,6 @@
-# Agent Arcane
+# Agent Archer
 
-Minimal ARC chain trading agent for Circle's ARC EVM network. USDC is the native gas token (6 decimals). Read `arcane.py` before running with real capital.
+Minimal ARC chain trading agent for Circle's ARC EVM network. USDC is the native gas token (6 decimals). Read `archer.py` before running with real capital.
 
 ## Quick start
 
@@ -23,7 +23,7 @@ Minimal ARC chain trading agent for Circle's ARC EVM network. USDC is the native
 4. Run the agent loop (DRY_RUN=true by default):
 
    ```bash
-   uv run python arcane.py
+   uv run python archer.py
    ```
 
 5. Start the FastAPI control plane:
@@ -36,7 +36,7 @@ Minimal ARC chain trading agent for Circle's ARC EVM network. USDC is the native
 
 ## Strategy
 
-The `strategy()` function in `arcane.py` is your primary extension point. It receives the current USDC balance and gas price, and returns an action (`BUY`, `SELL`, or `HOLD`), amount, and note. Replace the default no-op HOLD logic with your own ARC-native trading rules and contract calls.
+The `strategy()` function in `archer.py` is your primary extension point. It receives the current USDC balance and gas price, and returns an action (`BUY`, `SELL`, or `HOLD`), amount, and note. Replace the default no-op HOLD logic with your own ARC-native trading rules and contract calls.
 
 ## ARC specifics
 

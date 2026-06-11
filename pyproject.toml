@@ -1,5 +1,5 @@
 [project]
-name = "arcane"
+name = "archer"
 version = "0.1.0"
 description = "Minimal ARC chain trading agent for Circle's ARC EVM network"
 readme = "README.md"

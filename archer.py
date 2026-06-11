@@ -1,5 +1,5 @@
 """
-Arcane — Minimal ARC Chain Trading Agent
+Archer — Minimal ARC Chain Trading Agent
 ~200 lines. Read every line before you run it with real capital.
 """
 
@@ -10,7 +10,7 @@ from chain import get_gas_price, get_usdc_balance, send_tx, to_usdc_units, w3
 from config import settings
 from db import init_db, log_trade
 
-logger = logging.getLogger("arcane")
+logger = logging.getLogger("archer")
 
 
 async def strategy(balance_usdc: float, gas_price: int) -> dict:
@@ -67,7 +67,7 @@ async def main() -> None:
     acct = w3.eth.account.from_key(settings.PRIVATE_KEY)
     wallet = acct.address
 
-    logger.info(f"Agent Arcane starting | wallet={wallet} | dry_run={settings.DRY_RUN}")
+    logger.info(f"Agent Archer starting | wallet={wallet} | dry_run={settings.DRY_RUN}")
     if settings.DRY_RUN:
         logger.warning("DRY RUN MODE ACTIVE — no real transactions")
     else:
